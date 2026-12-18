@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(208, 221, 221);
+}
+.card{
+    width: 350px;
+    height: 280px;
+    padding: 25px;
+    background-color: white;
+    border-radius:20px;
+    margin-top: 200px;
+    margin-left: 750px;
+}
+.nlabel{
+    top: 240px;
+    left: 800px;
+    font-size: 30px;
+}
+.bloconome{
+    top: 150px;
+    left: 310px;
+}
+.elabel{
+    left: 300px;
+    top: 180px;
+    font-size: 30px;
+}
+.blocoemail{
+    left: 310px;
+    top: 220px;
+}
+.slabel{
+    left: 300px;
+    top: 250px;
+    font-size: 30px;
+}
+.blocosenha{
+    left: 310px;
+    top: 290px;
+}
+button{
+    left:50px;
+    top:250px;
+}
+
+.cc{
+    font-size: 30px;
+    font-weight: 900;
+}

@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <header> 
+        <h1>Bem-vindo(a), informe os dados a seguir para progredir com seu cadastro </h1> 
+    </header>
+   <div class="card">
+   <form action="/enviar" method="post">
+    <header class="hee"> <span class="cc">Cadastro</header></span>
+    <div>
+    <label class="nlabel" for="nome">Informe seu nome</label>
+    <input class="bloconome" type="text" id="nome" name="nome" placeholder="Digite seu nome" required minlength="3">
+    </div>
+    <div class="aemei">
+    <label class="elabel" for="email">Cadastre seu e-mail</label>
+    <input class="blocoemail" type="email" id="email" name="email" placeholder="Digite seu email" required>
+   </div>
+   <div>
+    <label class="slabel" for="senha">Digite sua senha</label>
+    <input class="blocosenha" type="password" id="senha" name="senha" placeholder="Digite sua senha" required minlength="8">
+   </div>
+    <button type="submit">Enviar</button>
+   </form>
+   </div>
+</body>
+</html>
